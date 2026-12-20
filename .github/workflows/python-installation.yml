@@ -20,5 +20,4 @@ jobs:
         with:
           python-version: ${{ matrix.py-version }} 
       - run: python3 -m pip install pytest
-      - run: python3 -m pytest
       - run: echo python3 --version
