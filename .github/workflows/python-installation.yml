@@ -18,6 +18,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.py-version }}  
+          python-version: ${{ matrix.py-version }} 
+      - run: python3 -m pip install pytest
       - run: python3 -m pytest
       - run: echo python3 --version
